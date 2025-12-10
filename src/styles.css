@@ -1,0 +1,44 @@
+:root{
+  --pink:#F90DA3;
+  --yellow:#FDD90B;
+  --dark:#151217;
+  --red:#DA001E;
+  --bg: #fff5f8;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Comfortaa', system-ui, -apple-system, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+h1,h2,h3,h4{
+  font-family: 'Poppins', 'Comfortaa', sans-serif;
+  letter-spacing: .5px;
+}
+a{ color: var(--pink); text-decoration: none;}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.grid{display:grid; gap:1rem}
+.products{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.card{
+  background:white; border:1px solid rgba(0,0,0,.05); border-radius:12px; padding:1rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+.price{font-weight:700; color:var(--red)}
+.btn{
+  display:inline-block; padding:.5rem .75rem; border-radius:8px; border:1px solid var(--pink);
+  background:linear-gradient(180deg,var(--pink), #ff79c9); color:white; font-weight:700;
+}
+.toolbar{display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-bottom:1rem}
+input[type='search'], select{
+  padding:.5rem .75rem; border:1px solid #ddd; border-radius:8px; outline:none;
+}
+header.site{position:sticky;top:0;background:white;border-bottom:4px solid var(--yellow); z-index:20}
+header .wrap{display:flex; align-items:center; justify-content:space-between; gap:1rem}
+nav a{margin:0 .5rem; font-weight:700}
+nav a.active{color:var(--red);}
+footer.site{margin-top:2rem; padding:2rem 0; background:#fff; border-top:4px solid var(--yellow)}
+.logo{display:flex; align-items:center; gap:.5rem}
+.logo img{height:42px}
+.badge{background:var(--yellow); color:#000; padding:.15rem .5rem; border-radius:6px; font-size:.8rem; font-weight:700}
